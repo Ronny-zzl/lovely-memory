@@ -1,1 +1,5 @@
-{}
+{
+  "events": {
+    "498079": { "types": ["external", "free"] }
+  }
+}
