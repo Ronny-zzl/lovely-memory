@@ -25,7 +25,8 @@
   ],
   "costumes": [
     { "id": "lovely-felis", "name": "ラブリィフェリス衣装", "since": "2026-09-04" },
-    { "id": "malymoon", "name": "Malymoon衣装", "special": true }
+    { "id": "malymoon", "name": "Malymoon衣装", "special": true },
+    { "id": "white-santa", "name": "白サンタ衣装", "special": true }
   ],
   "defaultEra": "1st",
   "defaultUnit": "all",
