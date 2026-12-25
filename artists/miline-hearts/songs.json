@@ -225,5 +225,140 @@
         "role": "オープニングテーマ"
       }
     ]
+  },
+  {
+    "id": "s016",
+    "title": "僕らの制服クリスマス",
+    "era": "cover",
+    "credits": {
+      "lyrics": "指原莉乃",
+      "music": "加藤大和",
+      "arrangement": "湯浅篤"
+    },
+    "cover": {
+      "artist": "=LOVE",
+      "release": {
+        "date": "2017-12-06",
+        "title": "僕らの制服クリスマス"
+      }
+    }
+  },
+  {
+    "id": "s017",
+    "title": "サンタが町にやってくる",
+    "aliases": [
+      "Santa Claus Is Comin' to Town"
+    ],
+    "era": "cover",
+    "credits": {
+      "lyrics": "Haven Gillespie",
+      "music": "J. Fred Coots"
+    },
+    "note": "アメリカのクリスマスソング（1934 年）"
+  },
+  {
+    "id": "s018",
+    "title": "クリスマスソング",
+    "era": "cover",
+    "credits": {
+      "lyrics": "清水依与吏",
+      "music": "清水依与吏"
+    },
+    "cover": {
+      "artist": "back number",
+      "release": {
+        "date": "2015-11-18",
+        "title": "クリスマスソング"
+      }
+    },
+    "tieups": [
+      {
+        "type": "drama",
+        "work": "5→9～私に恋したお坊さん～",
+        "role": "主題歌"
+      }
+    ]
+  },
+  {
+    "id": "s019",
+    "title": "Snow halation",
+    "era": "cover",
+    "credits": {
+      "lyrics": "畑亜貴",
+      "music": "山田高弘"
+    },
+    "cover": {
+      "artist": "μ's",
+      "release": {
+        "date": "2010-12-22",
+        "title": "Snow halation"
+      }
+    },
+    "tieups": [
+      {
+        "type": "anime",
+        "work": "ラブライブ!",
+        "role": "挿入歌"
+      }
+    ]
+  },
+  {
+    "id": "s020",
+    "title": "Merry × Merry Xmas★",
+    "aliases": [
+      "Merry × Merry Xmas☆"
+    ],
+    "era": "cover",
+    "cover": {
+      "artist": "E-girls",
+      "release": {
+        "date": "2015-12-23",
+        "title": "Merry × Merry Xmas★"
+      }
+    }
+  },
+  {
+    "id": "s021",
+    "title": "はんぶんこクリスマス",
+    "era": "cover",
+    "cover": {
+      "artist": "≠ME",
+      "release": {
+        "date": "2025-12-10",
+        "title": "排他的ファイター"
+      }
+    }
+  },
+  {
+    "id": "s022",
+    "title": "メリクリ",
+    "era": "cover",
+    "credits": {
+      "lyrics": "康珍化",
+      "music": "原一博"
+    },
+    "cover": {
+      "artist": "BoA",
+      "release": {
+        "date": "2004-12-01",
+        "title": "メリクリ"
+      }
+    }
+  },
+  {
+    "id": "s023",
+    "title": "クリスマス・イブ",
+    "era": "cover",
+    "credits": {
+      "lyrics": "山下達郎",
+      "music": "山下達郎"
+    },
+    "cover": {
+      "artist": "山下達郎",
+      "release": {
+        "date": "1983-06-08",
+        "title": "MELODIES"
+      }
+    }
   }
 ]

@@ -1,27 +1,43 @@
 # 2026-12-25 Mi'Line Hearts ONE-MAN LIVE「Our Melody vol.3〜クリスマスってみんなで過ごす日だよね？〜」
 
 event: 492891
-note: |-
-  M3 僕らの制服クリスマス - =LOVE
-  EN1 サンタが町にやってくる　💜
-  EN2 クリスマスソング - back number 💜❤️
-  EN3 Snow Halation - μ's ❤️
-  EN4 Merry × Merry Xmas☆ - E-girls 🩵
-  EN5 はんぶんこクリスマス - ≠ME 🩵🩷
-  EN6 メリクリ - BoA 🩷
-  EN7 クリスマス・イブ - 山下達郎 全員
-  EN8 僕と君の特別
-  EN9 ミライライン
-  EN10 積極的ヒロイン
-
-  ※ EN1-6はShort Ver
 items:
   - 初恋の合図
   - Our Melody
-  - "?"
+  - 僕らの制服クリスマス
   - We are Mi'Line Hearts
   - 無限大アップデート
   - 恋色パステル
   - 積極的ヒロイン+♡
-  - 僕と君の特別
-  - ミライライン
+  - song: サンタが町にやってくる
+    members: [honoka]
+    encore: true
+    note: short ver.
+  - song: クリスマスソング
+    members: [honoka, natsu]
+    encore: true
+    note: short ver.
+  - song: Snow halation
+    members: [natsu]
+    encore: true
+    note: short ver.
+  - song: Merry × Merry Xmas★
+    members: [ako]
+    encore: true
+    note: short ver.
+  - song: はんぶんこクリスマス
+    members: [ako, momoko]
+    encore: true
+    note: short ver.
+  - song: メリクリ
+    members: [momoko]
+    encore: true
+    note: short ver.
+  - song: クリスマス・イブ
+    encore: true
+  - song: 僕と君の特別
+    encore: true
+  - song: ミライライン
+    encore: true
+  - song: 積極的ヒロイン+♡
+    encore: true
