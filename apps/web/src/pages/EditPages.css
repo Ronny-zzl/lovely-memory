@@ -225,6 +225,13 @@
   color: var(--fg);
 }
 
+.editor-covers summary {
+  margin-bottom: 8px;
+  cursor: pointer;
+  list-style-position: inside;
+  font-size: var(--text-sm);
+}
+
 .editor-add-new {
   border-color: var(--accent);
   background: var(--accent-soft);

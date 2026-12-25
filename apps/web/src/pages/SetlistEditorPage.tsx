@@ -90,6 +90,15 @@ export function SetlistEditorPage() {
   const nq = normalizeTitle(q);
   const candidates = nq ? ranked.filter((s) => [s.title, ...s.aliases].some((t) => normalizeTitle(t).includes(nq))) : ranked;
   const exact = q.trim() ? findSong(songs, { label: q.trim(), title: q.trim() }) : undefined;
+  // カバー曲は数が多くなりやすいので、検索していないときは折りたたみに分ける（検索中は全部並べる）
+  const isCoverSong = (s: (typeof songs)[number]) => !!s.cover || s.era === "cover";
+  const shown = nq ? candidates : candidates.filter((s) => !isCoverSong(s));
+  const folded = nq ? [] : candidates.filter(isCoverSong);
+  const chip = (s: (typeof songs)[number]) => (
+    <button key={s.id} type="button" className="chip" onClick={() => add(s.title)}>
+      {s.title}
+    </button>
+  );
 
   // 曲を足す先のステージ（選んでいなければ最後のステージ）
   const target = targetStage !== undefined && targetStage < draft.stages.length ? targetStage : draft.stages.length - 1;
@@ -356,11 +365,7 @@ export function SetlistEditorPage() {
           <input type="search" placeholder="曲名で探す（別表記でも）" value={q} onChange={(e) => setQ(e.target.value)} />
         </div>
         <div className="editor-chips">
-          {candidates.map((s) => (
-            <button key={s.id} type="button" className="chip" onClick={() => add(s.title)}>
-              {s.title}
-            </button>
-          ))}
+          {shown.map(chip)}
           {q.trim() && !exact && (
             <button type="button" className="chip editor-add-new" onClick={() => add(q.trim())}>
               ＋ 新しい曲「{q.trim()}」として追加
@@ -370,6 +375,14 @@ export function SetlistEditorPage() {
             ？ 思い出せない曲
           </button>
         </div>
+        {folded.length > 0 && (
+          <details className="editor-covers">
+            <summary>
+              カバー曲<span className="muted small"> {folded.length} 曲</span>
+            </summary>
+            <div className="editor-chips">{folded.map(chip)}</div>
+          </details>
+        )}
         <button
           type="button"
           className="share-button editor-add-stage"
