@@ -169,6 +169,19 @@ function commonLength(a: string, b: string): number {
   return best;
 }
 
+/** 見出しの無い告知でも、冒頭にこの文字数以上イベント名と同じ部分があればセトリ告知とみなす */
+const HEADER_TITLE_MIN = 6;
+
+/**
+ * 告知文の冒頭（最初の曲行より前）にイベント名が書かれているか。
+ * 「セトリ」の見出しが無く、イベント名 → M1_ … と続く告知を拾うため（収録曲一覧などは冒頭がイベント名にならない）
+ */
+export function headerNamesEvent(text: string, title: string, ignoreWords: string[] = []): boolean {
+  const ignore = ignoreWords.map(normalizeTitle).filter(Boolean);
+  const strip = (s: string) => ignore.reduce((acc, w) => acc.replaceAll(w, ""), normalizeTitle(s));
+  return commonLength(strip(headerText(text)), strip(title)) >= HEADER_TITLE_MIN;
+}
+
 function prevDate(date: string): string {
   const d = new Date(`${date}T00:00:00Z`);
   d.setUTCDate(d.getUTCDate() - 1);

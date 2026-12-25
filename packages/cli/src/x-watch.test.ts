@@ -109,6 +109,26 @@ describe("decide", () => {
   it("ignores numbered lists that are not setlist announcements", () => {
     expect(run([tw("100", "2026-11-18T21:55", "NEW EP 収録曲\nM1_ 宣言前夜\nM2_ もしも")])).toEqual([]);
   });
+
+  it("imports an announcement without a セトリ heading when it starts with the event name", () => {
+    const xmas = ev(
+      5,
+      "2026-12-25",
+      "18:00",
+      "【12/25】『ArcJewelクリスマスLIVE 2026 -NIGHT公演：Happy Merry Christmas☆-in池袋harevutai』",
+    );
+    const text = "ArcJewelクリスマスLIVE 2026\n\nM1_ 宣言前夜\n作詞・作曲：前山田健一\n\nM2_ もしも\n作詞・作曲・編曲：Akki\n\n#太陽月夜";
+    const out = decide({
+      tweets: [tw("200", "2026-12-25T21:15", text)],
+      events: [xmas],
+      songs,
+      artistName: "太陽と踊れ月夜に唄え",
+      hasSetlist: () => false,
+      ownImport: () => false,
+      handled: new Set(),
+    });
+    expect(out.map((d) => [d.kind, "event" in d ? d.event.id : undefined])).toEqual([["import", 5]]);
+  });
 });
 
 describe("x-api helpers", () => {

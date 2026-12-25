@@ -3,7 +3,7 @@
  */
 import { findSong, isLiveEvent, looksLikeSetlistAnnouncement, type ResolvedEvent, type Setlist, type Song } from "@lovely-memory/core";
 import { buildSetlist } from "./setlist-build.ts";
-import { extractPosts, matchPosts, toJst, type CollectedTweet, type SetlistPost } from "./tweet-match.ts";
+import { extractPosts, headerNamesEvent, matchPosts, toJst, type CollectedTweet, type SetlistPost } from "./tweet-match.ts";
 
 /** セトリ告知を待つのは開演から翌日のこの時刻（JST）まで（朝から夜までの大型イベントもあるので「開演から N 時間」にしない） */
 export const WATCH_UNTIL_NEXT_DAY = "02:00";
@@ -62,7 +62,7 @@ export type Decision =
 
 /**
  * 集めたポストから、何を取り込むかを決める。
- * - 「セトリ」等の見出しがある告知だけを対象にする（リリース告知の収録曲一覧などを拾わない）
+ * - 「セトリ」等の見出しがあるか、冒頭にイベント名がある告知だけを対象にする（リリース告知の収録曲一覧などを拾わない）
  * - 見つけたらすぐに取り込む。スレッドの続きが後から来たら、合わせたもので取り込み直す
  * - 既にセトリがあるイベントは上書きしない（手動で入れたもの・修正したものを優先）。
  *   例外は ownImport（自動で取り込んだまま、誰も手を加えていないもの）
@@ -79,9 +79,12 @@ export function decide(opts: {
   handled: Set<string>;
 }): Decision[] {
   const { songs } = opts;
-  const posts = extractPosts(opts.tweets, { isKnownSong: (item) => findSong(songs, item) !== undefined }).filter((p) =>
-    looksLikeSetlistAnnouncement(p.tweets[0]!.text),
-  );
+  const live = opts.events.filter(isLiveEvent);
+  const posts = extractPosts(opts.tweets, { isKnownSong: (item) => findSong(songs, item) !== undefined }).filter((p) => {
+    const first = p.tweets[0]!.text;
+    // 見出しが無くても、冒頭がイベント名なら告知とみなす（2026-12-25 の「ArcJewelクリスマスLIVE 2026\nM1_ …」）
+    return looksLikeSetlistAnnouncement(first) || live.some((e) => headerNamesEvent(first, e.title, [opts.artistName]));
+  });
 
   const out: Decision[] = [];
   // 処理済みの告知も照合には含める（同じイベントに後の告知が割り当てられないように）
