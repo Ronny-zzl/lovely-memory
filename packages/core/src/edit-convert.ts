@@ -84,7 +84,7 @@ export function setlistToDraft(s: Setlist | undefined): Draft {
   };
 }
 
-/** 古い形の下書き（このブラウザに残っていたもの）を今の形に */
+/** このブラウザに残っていた下書きを読み込む（古い形なら今の形に。曲の key は振り直す） */
 export function upgradeDraft(d: Draft): Draft {
   return {
     ...d,
@@ -93,7 +93,9 @@ export function upgradeDraft(d: Draft): Draft {
       ...st,
       collab: !!st.collab,
       rest: st.rest ?? {},
-      items: st.items.map((r) => ({ ...r, with: r.with ?? "", collab: !!r.collab, rest: r.rest ?? {} })),
+      // key は画面を開くたびに 1 から振り直すので、残っていた key のままだと、このあと足す曲と重なる
+      // （重なると EN・✕・メモが 2 曲に効いてしまう）。読み込むときに振り直す
+      items: st.items.map((r) => ({ ...r, key: nextKey++, with: r.with ?? "", collab: !!r.collab, rest: r.rest ?? {} })),
     })),
   };
 }
