@@ -309,6 +309,10 @@
       "Merry × Merry Xmas☆"
     ],
     "era": "cover",
+    "credits": {
+      "lyrics": "小竹正人",
+      "music": "YADAKO・Dirty Orange"
+    },
     "cover": {
       "artist": "E-girls",
       "release": {
@@ -321,6 +325,11 @@
     "id": "s021",
     "title": "はんぶんこクリスマス",
     "era": "cover",
+    "credits": {
+      "lyrics": "指原莉乃",
+      "music": "塚田耕平",
+      "arrangement": "湯浅篤"
+    },
     "cover": {
       "artist": "≠ME",
       "release": {
