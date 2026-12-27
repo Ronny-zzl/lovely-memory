@@ -1133,5 +1133,108 @@
         "label": "1st ONEMAN BAND LIVE"
       }
     ]
+  },
+  {
+    "id": "s046",
+    "title": "告白日和、です！",
+    "era": "cover",
+    "credits": {
+      "lyrics": "畑亜貴",
+      "music": "若林充",
+      "arrangement": "若林充"
+    },
+    "cover": {
+      "artist": "南ことり・小泉花陽（μ's）",
+      "release": {
+        "date": "2012-06-27",
+        "title": "告白日和、です！"
+      }
+    }
+  },
+  {
+    "id": "s047",
+    "title": "ダイヤモンドハッピー",
+    "era": "cover",
+    "credits": {
+      "lyrics": "畑亜貴",
+      "music": "石濱翔",
+      "arrangement": "石濱翔"
+    },
+    "cover": {
+      "artist": "STAR☆ANIS",
+      "release": {
+        "date": "2013-06-26",
+        "title": "ダイヤモンドハッピー/ヒラリ/ヒトリ/キラリ"
+      }
+    },
+    "tieups": [
+      {
+        "type": "anime",
+        "work": "アイカツ!",
+        "role": "オープニングテーマ"
+      }
+    ]
+  },
+  {
+    "id": "s048",
+    "title": "いぬねこ。青春真っ盛り",
+    "era": "cover",
+    "credits": {
+      "lyrics": "鈴木まなか",
+      "music": "鈴木まなか・Hiroki Sagawa・サイトウリョースケ",
+      "arrangement": "鈴木まなか・Hiroki Sagawa"
+    },
+    "cover": {
+      "artist": "わーすた",
+      "release": {
+        "date": "2015-10-05",
+        "title": "いぬねこ。青春真っ盛り"
+      }
+    }
+  },
+  {
+    "id": "s049",
+    "title": "キスハグ侵略者！",
+    "era": "cover",
+    "credits": {
+      "lyrics": "Medansy",
+      "music": "西野将哉・Medansy",
+      "arrangement": "西野将哉"
+    },
+    "cover": {
+      "artist": "iLiFE!",
+      "release": {
+        "date": "2024-05-01",
+        "title": "キスハグ侵略者！"
+      }
+    }
+  },
+  {
+    "id": "s050",
+    "title": "ハイシャウトダウナー",
+    "era": "cover",
+    "credits": {
+      "lyrics": "青柳諒",
+      "music": "青柳諒"
+    },
+    "cover": {
+      "artist": "夜光性アミューズ",
+      "release": {
+        "date": "2023-10-27",
+        "title": "あとらくちょん!"
+      }
+    }
+  },
+  {
+    "id": "s051",
+    "title": "アンチコンプリート",
+    "era": "cover",
+    "cover": {
+      "artist": "myojou",
+      "release": {
+        "date": "2026-02-09",
+        "title": "アンチコンプリート"
+      }
+    }
   }
 ]
