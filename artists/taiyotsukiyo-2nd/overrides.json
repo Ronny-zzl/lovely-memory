@@ -12,7 +12,8 @@
     "502618": { "types": ["taiban"] },
     "491702": { "costume": "malymoon" },
     "494522": { "costume": "malymoon" },
-    "501736": { "costume": "white-santa" }
+    "501736": { "costume": "white-santa" },
+    "498229": { "costume": "unit-cover" }
   },
   "extraEvents": []
 }
