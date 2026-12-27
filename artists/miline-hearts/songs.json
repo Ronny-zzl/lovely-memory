@@ -254,7 +254,9 @@
       "lyrics": "Haven Gillespie",
       "music": "J. Fred Coots"
     },
-    "note": "アメリカのクリスマスソング（1934 年）"
+    "cover": {
+      "artist": "アメリカのクリスマスソング（1934 年）"
+    }
   },
   {
     "id": "s018",

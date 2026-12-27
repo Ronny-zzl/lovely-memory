@@ -34,6 +34,8 @@ async function validateOne(artistId: string, showMissing: boolean): Promise<numb
     }
     if (s.era && !eraIds.has(s.era)) err(`songs.json: ${s.id} の era "${s.era}" が artist.json にない`);
     if (s.unit && !unitIds.has(s.unit)) err(`songs.json: ${s.id} の unit "${s.unit}" が artist.json にない`);
+    // 集計は cover の有無でカバー曲を見分ける。era だけだと、ランキングや歌唱率に持ち歌として混ざる
+    if (s.era === "cover" && !s.cover) err(`songs.json: ${s.id}「${s.title}」はカバー曲（era）なのに cover（原曲）がない`);
   }
 
   // events + overrides
