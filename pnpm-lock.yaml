@@ -214,7 +214,7 @@ importers:
     dependencies:
       '@fontsource/m-plus-rounded-1c':
         specifier: ^6.0.0
-        version: 6.0.0
+        version: 6.0.1
       '@lovely-memory/core':
         specifier: workspace:*
         version: link:../../packages/core
@@ -569,8 +569,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource/m-plus-rounded-1c@6.0.0':
-    resolution: {integrity: sha512-xrjGJXlr1VOwpDzGngr1b7aeNOyBcZcWIj9O+PFk5kpi1g2rBBKJcU3w+cT0KZHW3C9UBKqypnFPmBbDlhOBWA==}
+  '@fontsource/m-plus-rounded-1c@6.0.1':
+    resolution: {integrity: sha512-z44pgdg/APkq1muwc6tYxw57guxPu4kir7mRJ52OqarXUlbzgEIa7XZ6+05a/XaZugAv5KQtC4JicUK0/FK2Og==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -2092,7 +2092,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource/m-plus-rounded-1c@6.0.0': {}
+  '@fontsource/m-plus-rounded-1c@6.0.1': {}
 
   '@img/colour@1.1.0': {}
 
